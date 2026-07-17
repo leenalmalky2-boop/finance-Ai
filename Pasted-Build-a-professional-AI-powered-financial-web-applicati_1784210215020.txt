@@ -1,0 +1,270 @@
+Build a professional AI-powered financial web application called "FinSight AI" for Bank Alinma Hackathon.
+
+The purpose of the application is to help users understand, compare, and choose financial offers using Artificial Intelligence.
+
+The application should feel like a real banking product, not a student project.
+
+Use:
+- HTML
+- CSS
+- Vanilla JavaScript
+
+----------------------------------------
+
+DESIGN
+
+Use a premium banking UI.
+
+Colors:
+- White
+- Emerald Green (#009B77)
+- Dark Gray
+- Light Gray background
+
+Style:
+- Modern
+- Minimal
+- Glassmorphism cards
+- Soft shadows
+- Rounded corners
+- Smooth animations
+- Responsive for mobile and desktop
+
+Use Font Awesome icons.
+
+----------------------------------------
+
+HOME PAGE
+
+Hero section with illustration.
+
+Title:
+
+FinSight AI
+
+Subtitle:
+
+Your AI Financial Advisor.
+
+Buttons:
+
+Analyze Offer
+
+Learn More
+
+Features cards:
+
+• AI Contract Analysis
+
+• Financial Suitability Score
+
+• Offer Comparison
+
+• Financial Twin Simulation
+
+• Hidden Fees Detection
+
+----------------------------------------
+
+CUSTOMER PROFILE PAGE
+
+Collect:
+
+Full Name
+
+Age
+
+Monthly Salary
+
+Monthly Expenses
+
+Current Loans
+
+Employment Status
+
+Financial Goal
+
+(Home)
+
+(Car)
+
+(Personal Finance)
+
+(Credit Card)
+
+Desired Financing Amount
+
+Desired Financing Period
+
+Continue button
+
+----------------------------------------
+
+UPLOAD PAGE
+
+Beautiful drag & drop upload area.
+
+Accept:
+
+PDF
+
+Images
+
+Show uploaded file preview.
+
+Animated Analyze button.
+
+----------------------------------------
+
+AI ANALYSIS PAGE
+
+Create an AI dashboard.
+
+Display:
+
+Overall Suitability Score
+(out of 100)
+
+Gauge chart
+
+Summary Card
+
+Advantages
+
+Risks
+
+Hidden Fees
+
+Monthly Installment
+
+Total Cost
+
+Early Settlement Information
+
+Penalty Warning
+
+AI Recommendation Card
+
+Explain WHY this offer is recommended.
+
+----------------------------------------
+
+COMPARE PAGE
+
+Allow comparison between two offers.
+
+Create professional comparison table.
+
+Compare:
+
+Monthly Payment
+
+APR
+
+Fees
+
+Profit Rate
+
+Financing Period
+
+Early Settlement
+
+Suitability Score
+
+Highlight the better offer automatically.
+
+----------------------------------------
+
+FINANCIAL TWIN PAGE
+
+This is the innovation feature.
+
+Create a Digital Financial Twin.
+
+Simulate the user's financial future.
+
+Show:
+
+Monthly obligation percentage
+
+Savings prediction
+
+Financial risk
+
+Future affordability
+
+Timeline chart
+
+Future recommendation
+
+----------------------------------------
+
+DASHBOARD
+
+Professional dashboard.
+
+Cards:
+
+Suitability Score
+
+Financial Health
+
+Recommended Offer
+
+Risk Level
+
+Savings
+
+Recent Analysis
+
+Charts:
+
+Pie Chart
+
+Line Chart
+
+Bar Chart
+
+----------------------------------------
+
+AI EXPERIENCE
+
+Create fake AI responses using mock data.
+
+Display animated typing effect.
+
+Loading screen:
+
+"Analyzing your contract..."
+
+Progress animation.
+
+----------------------------------------
+
+EXTRA FEATURES
+
+Dark Mode
+
+Smooth transitions
+
+Local Storage
+
+Notification popup
+
+Professional icons
+
+Animated cards
+
+Hover effects
+
+Statistics cards
+
+Modern footer
+
+----------------------------------------
+
+The final result should look like a fintech startup product ready for investors and hackathon judges.
+
+Focus heavily on UX, UI, innovation, and professionalism.
+
+Improve this application to make it look like a real fintech startup used by Bank Alinma judges. Add premium UI, smooth animations, and better user experience.”
